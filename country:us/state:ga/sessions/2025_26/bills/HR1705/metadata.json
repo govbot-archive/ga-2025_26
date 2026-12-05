@@ -1,0 +1,150 @@
+{
+  "legislative_session": "2025_26",
+  "identifier": "HR 1705",
+  "title": "State Representative Roger Bruce Intersection; Fulton County; dedicate",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "resolution"
+  ],
+  "subject": [
+    "HIGHWAYS, BRIDGES, AND FERRIES"
+  ],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A RESOLUTION recognizing State Representative Roger Bruce and dedicating an intersection in his honor; and for other purposes."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ga-2025_26-hr1705"
+    }
+  ],
+  "actions": [
+    {
+      "description": "House Hopper",
+      "date": "2026-03-16",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:20Z"
+      }
+    },
+    {
+      "description": "House First Readers",
+      "date": "2026-03-18",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:20Z"
+      }
+    },
+    {
+      "description": "House Second Readers",
+      "date": "2026-03-19",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:20Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Debra Bazemore",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Debra Bazemore\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Mekyah McQueen",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Mekyah McQueen\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Derrick Jackson",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Derrick Jackson\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Lydia Glaize",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Lydia Glaize\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Kim Schofield",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Kim Schofield\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "LC 39 5068/a",
+      "links": [
+        {
+          "url": "http://www.legis.ga.gov/Legislation/20252026/245968.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "",
+      "extras": {
+        "_internal_document_id": 245968,
+        "_version_id": 2
+      }
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "note": "api"
+    },
+    {
+      "url": "http://webservices.legis.ga.gov/GGAServices/Legislation/Service.svc?wsdl",
+      "note": "api"
+    },
+    {
+      "url": "https://www.legis.ga.gov/legislation/74110",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "guid": 74110
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ga/government",
+    "name": "Georgia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ga"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-05T17:17:20Z"
+  }
+}

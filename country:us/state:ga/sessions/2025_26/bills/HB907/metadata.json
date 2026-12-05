@@ -1,0 +1,378 @@
+{
+  "legislative_session": "2025_26",
+  "identifier": "HB 907",
+  "title": "Completion Special Schools Act; certain local school systems to either be a party to a collaborative operating agreement with a completion special school or provide certain education programs and services; require",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "EDUCATION",
+    "LOCAL GOVERNMENT"
+  ],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL to be entitled an Act to amend Article 31C of Chapter 2 of Title 20 of the Official Code of Georgia Annotated, the \"Completion Special Schools Act,\" so as to require certain local school systems to either be a party to a collaborative operating agreement with a completion special school or provide certain education programs and services to students in grades nine through 12; to require local school systems to provide to completion special schools the contact information for students who stop attending or withdraw from the local school system, subject to conditions and exceptions; to provide for related matters; to repeal conflicting laws; and for other purposes."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ga-2025_26-hb907"
+    }
+  ],
+  "actions": [
+    {
+      "description": "House Hopper",
+      "date": "2025-04-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "House First Readers",
+      "date": "2025-04-04",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "House Second Readers",
+      "date": "2026-01-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "House Committee Favorably Reported By Substitute",
+      "date": "2026-02-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage-favorable"
+      ],
+      "related_entities": [
+        {
+          "name": "Education",
+          "entity_type": "organization",
+          "organization_id": null
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "House Third Readers",
+      "date": "2026-02-11",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "House Passed/Adopted By Substitute",
+      "date": "2026-02-11",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "Senate Read and Referred",
+      "date": "2026-02-12",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Education and Youth",
+          "entity_type": "organization",
+          "organization_id": null
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "Senate Committee Favorably Reported",
+      "date": "2026-03-18",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage-favorable"
+      ],
+      "related_entities": [
+        {
+          "name": "Education and Youth",
+          "entity_type": "organization",
+          "organization_id": null
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "Senate Read Second Time",
+      "date": "2026-03-19",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "Senate Third Read",
+      "date": "2026-03-20",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "Senate Passed/Adopted",
+      "date": "2026-03-20",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "House Sent to Governor",
+      "date": "2026-04-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "House Date Signed by Governor",
+      "date": "2026-05-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "Act 392",
+      "date": "2026-05-05",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Jan Jones",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jan Jones\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jon Burns",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jon Burns\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Matt Dubnik",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Matt Dubnik\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Rick Jasperse",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Rick Jasperse\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Chris Erwin",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Chris Erwin\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Todd Jones",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Todd Jones\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB 907/AP*",
+      "links": [
+        {
+          "url": "http://www.legis.ga.gov/Legislation/20252026/246934.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "",
+      "extras": {
+        "_internal_document_id": 246934,
+        "_version_id": 8
+      }
+    },
+    {
+      "note": "LC 49 2636S/RCS",
+      "links": [
+        {
+          "url": "http://www.legis.ga.gov/Legislation/20252026/242363.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "",
+      "extras": {
+        "_internal_document_id": 242363,
+        "_version_id": 7
+      }
+    },
+    {
+      "note": "LC 49 2636S/rcs",
+      "links": [
+        {
+          "url": "http://www.legis.ga.gov/Legislation/20252026/242262.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "",
+      "extras": {
+        "_internal_document_id": 242262,
+        "_version_id": 6
+      }
+    },
+    {
+      "note": "LC 49 2519S/hs",
+      "links": [
+        {
+          "url": "http://www.legis.ga.gov/Legislation/20252026/241799.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "",
+      "extras": {
+        "_internal_document_id": 241799,
+        "_version_id": 4
+      }
+    },
+    {
+      "note": "LC 49 2420/a",
+      "links": [
+        {
+          "url": "http://www.legis.ga.gov/Legislation/20252026/238789.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "",
+      "extras": {
+        "_internal_document_id": 238789,
+        "_version_id": 2
+      }
+    }
+  ],
+  "documents": [],
+  "citations": [
+    {
+      "publication": "Acts of Georgia, 2026",
+      "citation": "Act 392",
+      "citation_type": "chapter",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
+  "sources": [
+    {
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "note": "api"
+    },
+    {
+      "url": "http://webservices.legis.ga.gov/GGAServices/Legislation/Service.svc?wsdl",
+      "note": "api"
+    },
+    {
+      "url": "https://www.legis.ga.gov/legislation/71990",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "guid": 71990
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ga/government",
+    "name": "Georgia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ga"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-05T17:17:21Z"
+  }
+}

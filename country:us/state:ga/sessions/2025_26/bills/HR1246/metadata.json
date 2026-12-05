@@ -1,0 +1,150 @@
+{
+  "legislative_session": "2025_26",
+  "identifier": "HR 1246",
+  "title": "National Canned Food Month in the State of Georgia; February; recognize",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "resolution"
+  ],
+  "subject": [
+    "AGRICULTURE"
+  ],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A RESOLUTION recognizing of February as National Canned Food Month in the State of Georgia; and for other purposes."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ga-2025_26-hr1246"
+    }
+  ],
+  "actions": [
+    {
+      "description": "House Hopper",
+      "date": "2026-02-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "House First Readers",
+      "date": "2026-02-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "House Second Readers",
+      "date": "2026-02-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Sylvia Wayfer Baker",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Sylvia Wayfer Baker\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Imani Barnes",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Imani Barnes\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Demetrius Douglas",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Demetrius Douglas\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Derrick McCollum",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Derrick McCollum\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Akbar Ali",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Akbar Ali\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "LC 129 0893/a",
+      "links": [
+        {
+          "url": "http://www.legis.ga.gov/Legislation/20252026/241713.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "",
+      "extras": {
+        "_internal_document_id": 241713,
+        "_version_id": 2
+      }
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "note": "api"
+    },
+    {
+      "url": "http://webservices.legis.ga.gov/GGAServices/Legislation/Service.svc?wsdl",
+      "note": "api"
+    },
+    {
+      "url": "https://www.legis.ga.gov/legislation/72905",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "guid": 72905
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ga/government",
+    "name": "Georgia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ga"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-05T17:17:21Z"
+  }
+}

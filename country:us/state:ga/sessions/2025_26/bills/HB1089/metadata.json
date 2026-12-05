@@ -1,0 +1,184 @@
+{
+  "legislative_session": "2025_26",
+  "identifier": "HB 1089",
+  "title": "Controlled substances; ivermectin as an over-the-counter medication; provide",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "CRIMES AND OFFENSES (CRIMINAL CODE)",
+    "FOOD, DRUGS, AND COSMETICS"
+  ],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL to be entitled an Act to amend Chapter 13 of Title 16 and Chapter 4 of Title 26 of the Official Code of Georgia Annotated, relating to controlled substances and pharmacists and pharmacies, respectively, so as to provide for ivermectin as an over-the-counter medication in this state; to remove ivermectin from the definition of, exceptions to, and exemptions from dangerous drugs; to provide for definitions; to provide for related matters; to repeal conflicting laws; and for other purposes."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ga-2025_26-hb1089"
+    }
+  ],
+  "actions": [
+    {
+      "description": "House Hopper",
+      "date": "2026-01-29",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:23Z"
+      }
+    },
+    {
+      "description": "House First Readers",
+      "date": "2026-02-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:23Z"
+      }
+    },
+    {
+      "description": "House Second Readers",
+      "date": "2026-02-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:23Z"
+      }
+    },
+    {
+      "description": "House Committee Favorably Reported By Substitute",
+      "date": "2026-03-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage-favorable"
+      ],
+      "related_entities": [
+        {
+          "name": "Health",
+          "entity_type": "organization",
+          "organization_id": null
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:23Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Karen Mathiak",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Karen Mathiak\"}",
+      "organization_id": null
+    },
+    {
+      "name": "David Clark",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"David Clark\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Leesa Hagan",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Leesa Hagan\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Charlice Byrd",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Charlice Byrd\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Noelle Kahaian",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Noelle Kahaian\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "LC 46 1504S/hs",
+      "links": [
+        {
+          "url": "http://www.legis.ga.gov/Legislation/20252026/245195.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "",
+      "extras": {
+        "_internal_document_id": 245195,
+        "_version_id": 4
+      }
+    },
+    {
+      "note": "LC 52 0943/a",
+      "links": [
+        {
+          "url": "http://www.legis.ga.gov/Legislation/20252026/240836.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "",
+      "extras": {
+        "_internal_document_id": 240836,
+        "_version_id": 2
+      }
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "note": "api"
+    },
+    {
+      "url": "http://webservices.legis.ga.gov/GGAServices/Legislation/Service.svc?wsdl",
+      "note": "api"
+    },
+    {
+      "url": "https://www.legis.ga.gov/legislation/72595",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "guid": 72595
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ga/government",
+    "name": "Georgia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ga"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-05T17:17:23Z"
+  }
+}

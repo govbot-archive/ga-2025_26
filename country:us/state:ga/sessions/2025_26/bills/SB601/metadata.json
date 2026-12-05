@@ -1,0 +1,356 @@
+{
+  "legislative_session": "2025_26",
+  "identifier": "SB 601",
+  "title": "Atlanta Board of Education; residency limitations on qualifications for employment of the executive assistant to the board, chief financial officer, and internal auditor; remove",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "EDUCATION"
+  ],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL to be entitled an Act to amend an Act to continue the existence of the Atlanta Independent School System under the management and control of the Atlanta Board of Education, approved June 3, 2003 (Ga. L. 2003, p. 4154), as amended, so as to remove residency limitations on qualifications for employment of the executive assistant to the board, chief financial officer, and internal auditor; to revise provisions related to the selection, removal, and supervision of the executive assistant to the board and the internal auditor; to provide for related matters; to repeal conflicting laws; and for other purposes."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ga-2025_26-sb601"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Senate Hopper",
+      "date": "2026-02-25",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "Senate Read and Referred",
+      "date": "2026-02-26",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "State and Local Governmental Operations",
+          "entity_type": "organization",
+          "organization_id": null
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "Senate Committee Favorably Reported",
+      "date": "2026-03-06",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage-favorable"
+      ],
+      "related_entities": [
+        {
+          "name": "State and Local Governmental Operations",
+          "entity_type": "organization",
+          "organization_id": null
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "Senate Passed/Adopted",
+      "date": "2026-03-06",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "House First Readers",
+      "date": "2026-03-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "House Second Readers",
+      "date": "2026-03-10",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "House Committee Favorably Reported",
+      "date": "2026-04-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage-favorable"
+      ],
+      "related_entities": [
+        {
+          "name": "Intragovernmental Coordination",
+          "entity_type": "organization",
+          "organization_id": null
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "House Third Readers",
+      "date": "2026-04-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "House Passed/Adopted",
+      "date": "2026-04-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "Senate Sent to Governor",
+      "date": "2026-04-10",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "Senate Date Signed by Governor",
+      "date": "2026-05-12",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "Act 700",
+      "date": "2026-05-12",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "Effective Date",
+      "date": "2026-05-12",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Sonya Halpern",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Sonya Halpern\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Nan Orrock",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Nan Orrock\"}",
+      "organization_id": null
+    },
+    {
+      "name": "RaShaun Kemp",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"RaShaun Kemp\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Elena Parent",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Elena Parent\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Josh McLaurin",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Josh McLaurin\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Sally Harrell",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Sally Harrell\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jaha Howard",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jaha Howard\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB 601/AP*",
+      "links": [
+        {
+          "url": "http://www.legis.ga.gov/Legislation/20252026/249089.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "",
+      "extras": {
+        "_internal_document_id": 249089,
+        "_version_id": 6
+      }
+    },
+    {
+      "note": "As Passed Senate",
+      "links": [
+        {
+          "url": "http://www.legis.ga.gov/Legislation/20252026/245228.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "",
+      "extras": {
+        "_internal_document_id": 245228,
+        "_version_id": 4
+      }
+    },
+    {
+      "note": "As introduced LC 47 3943",
+      "links": [
+        {
+          "url": "http://www.legis.ga.gov/Legislation/20252026/244217.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "",
+      "extras": {
+        "_internal_document_id": 244217,
+        "_version_id": 3
+      }
+    },
+    {
+      "note": "SB 601 Local Ad",
+      "links": [
+        {
+          "url": "http://www.legis.ga.gov/Legislation/20252026/244243.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "",
+      "extras": {
+        "_internal_document_id": 244243,
+        "_version_id": 2
+      }
+    }
+  ],
+  "documents": [],
+  "citations": [
+    {
+      "publication": "Acts of Georgia, 2026",
+      "citation": "Act 700",
+      "citation_type": "chapter",
+      "effective": null,
+      "expires": null,
+      "url": null
+    }
+  ],
+  "sources": [
+    {
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "note": "api"
+    },
+    {
+      "url": "http://webservices.legis.ga.gov/GGAServices/Legislation/Service.svc?wsdl",
+      "note": "api"
+    },
+    {
+      "url": "https://www.legis.ga.gov/legislation/73709",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "guid": 73709
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ga/government",
+    "name": "Georgia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ga"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-05T17:17:21Z"
+  }
+}

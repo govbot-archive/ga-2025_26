@@ -1,0 +1,218 @@
+{
+  "legislative_session": "2025_26",
+  "identifier": "HB 967",
+  "title": "Criminal Justice Coordinating Council; provide financial assistance to law enforcement agencies to equip certain motor vehicles with bullet-resistant features; establish grant program",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "LAW ENFORCEMENT OFFICERS AND AGENCIES"
+  ],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL to be entitled an Act to amend Chapter 6A of Title 35 of the Official Code of Georgia Annotated, relating to the Criminal Justice Coordinating Council, so as to establish a grant program to provide financial assistance to law enforcement agencies to equip certain motor vehicles with bullet-resistant features; to provide a definition; to establish criteria and procedures for such grants; to require reporting from grant recipients; to provide for related matters; to repeal conflicting laws; and for other purposes."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ga-2025_26-hb967"
+    }
+  ],
+  "actions": [
+    {
+      "description": "House Hopper",
+      "date": "2026-01-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "House First Readers",
+      "date": "2026-01-15",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "House Second Readers",
+      "date": "2026-01-16",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "House Committee Favorably Reported",
+      "date": "2026-02-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage-favorable"
+      ],
+      "related_entities": [
+        {
+          "name": "Public Safety and Homeland Security",
+          "entity_type": "organization",
+          "organization_id": null
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "House Third Readers",
+      "date": "2026-03-04",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "House Passed/Adopted",
+      "date": "2026-03-04",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "Senate Read and Referred",
+      "date": "2026-03-06",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Public Safety",
+          "entity_type": "organization",
+          "organization_id": null
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Jordan Ridley",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jordan Ridley\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jason Ridley",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jason Ridley\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Mitchell Horner",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Mitchell Horner\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Tim Fleming",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Tim Fleming\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Johnny Chastain",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Johnny Chastain\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Demetrius Douglas",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Demetrius Douglas\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "LC 63 0001/a",
+      "links": [
+        {
+          "url": "http://www.legis.ga.gov/Legislation/20252026/239852.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "",
+      "extras": {
+        "_internal_document_id": 239852,
+        "_version_id": 2
+      }
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "note": "api"
+    },
+    {
+      "url": "http://webservices.legis.ga.gov/GGAServices/Legislation/Service.svc?wsdl",
+      "note": "api"
+    },
+    {
+      "url": "https://www.legis.ga.gov/legislation/72216",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "guid": 72216
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ga/government",
+    "name": "Georgia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ga"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-05T17:17:21Z"
+  }
+}

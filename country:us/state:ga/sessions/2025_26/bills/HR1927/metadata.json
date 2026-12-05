@@ -1,0 +1,148 @@
+{
+  "legislative_session": "2025_26",
+  "identifier": "HR 1927",
+  "title": "Sharper, Dexter L.; expressing gratitude for his many years of dedicated service to the citizens of the State of Georgia; recognize",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "resolution"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A RESOLUTION recognizing and commending the honorable service of Dexter L. Sharper and expressing gratitude for his many years of dedicated service to the citizens of the State of Georgia; and for other purposes."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ga-2025_26-hr1927"
+    }
+  ],
+  "actions": [
+    {
+      "description": "House Hopper",
+      "date": "2026-03-25",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "House First Readers",
+      "date": "2026-03-25",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "House Read and Adopted",
+      "date": "2026-03-25",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Eric Bell",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Eric Bell\"}",
+      "organization_id": null
+    },
+    {
+      "name": "David Sampson",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"David Sampson\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Dar'shun Kendrick",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Dar'shun Kendrick\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Miriam Paris",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Miriam Paris\"}",
+      "organization_id": null
+    },
+    {
+      "name": "L.C. Myles",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"L.C. Myles\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "LC 129 1381/a",
+      "links": [
+        {
+          "url": "http://www.legis.ga.gov/Legislation/20252026/247546.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "",
+      "extras": {
+        "_internal_document_id": 247546,
+        "_version_id": 2
+      }
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "note": "api"
+    },
+    {
+      "url": "http://webservices.legis.ga.gov/GGAServices/Legislation/Service.svc?wsdl",
+      "note": "api"
+    },
+    {
+      "url": "https://www.legis.ga.gov/legislation/74475",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "guid": 74475
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ga/government",
+    "name": "Georgia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ga"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-05T17:17:21Z"
+  }
+}

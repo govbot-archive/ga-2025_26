@@ -1,0 +1,379 @@
+{
+  "legislative_session": "2025_26",
+  "identifier": "HB 979",
+  "title": "State government; procedures for retrocession of jurisdiction in certain circumstances; provide",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "STATE GOVERNMENT"
+  ],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL to be entitled an Act to amend Code Section 50-2-27 of the Official Code of Georgia Annotated, relating to the retrocession of jurisdiction over lands owned by the United States, so as to provide for procedures for the retrocession of jurisdiction in certain circumstances; to provide for related matters; to repeal conflicting laws; and for other purposes."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ga-2025_26-hb979"
+    }
+  ],
+  "actions": [
+    {
+      "description": "House Hopper",
+      "date": "2026-01-15",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:22Z"
+      }
+    },
+    {
+      "description": "House First Readers",
+      "date": "2026-01-16",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:22Z"
+      }
+    },
+    {
+      "description": "House Second Readers",
+      "date": "2026-01-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:22Z"
+      }
+    },
+    {
+      "description": "House Committee Favorably Reported",
+      "date": "2026-02-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage-favorable"
+      ],
+      "related_entities": [
+        {
+          "name": "Judiciary",
+          "entity_type": "organization",
+          "organization_id": null
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:22Z"
+      }
+    },
+    {
+      "description": "House Third Readers",
+      "date": "2026-03-04",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:22Z"
+      }
+    },
+    {
+      "description": "House Passed/Adopted",
+      "date": "2026-03-04",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:22Z"
+      }
+    },
+    {
+      "description": "Senate Read and Referred",
+      "date": "2026-03-06",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Veterans, Military, and Homeland Security",
+          "entity_type": "organization",
+          "organization_id": null
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:22Z"
+      }
+    },
+    {
+      "description": "Senate Committee Favorably Reported  By Substitute",
+      "date": "2026-03-18",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage-favorable"
+      ],
+      "related_entities": [
+        {
+          "name": "Veterans, Military, and Homeland Security",
+          "entity_type": "organization",
+          "organization_id": null
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:22Z"
+      }
+    },
+    {
+      "description": "Senate Read Second Time",
+      "date": "2026-03-19",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:22Z"
+      }
+    },
+    {
+      "description": "Senate Third Read",
+      "date": "2026-03-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:22Z"
+      }
+    },
+    {
+      "description": "Senate Passed/Adopted By Substitute",
+      "date": "2026-03-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:22Z"
+      }
+    },
+    {
+      "description": "House Agreed Senate Amend or Sub As Amended",
+      "date": "2026-03-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:22Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Josh Bonner",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Josh Bonner\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Tyler Paul Smith",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Tyler Paul Smith\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Bethany Ballard",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Bethany Ballard\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Soo Hong",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Soo Hong\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Scott Holcomb",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Scott Holcomb\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Sen Ctee Sub LC 46 1531S",
+      "links": [
+        {
+          "url": "http://www.legis.ga.gov/Legislation/20252026/246212.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "",
+      "extras": {
+        "_internal_document_id": 246212,
+        "_version_id": 14
+      }
+    },
+    {
+      "note": "Floor Amendment AM 39 0523",
+      "links": [
+        {
+          "url": "http://www.legis.ga.gov/Legislation/20252026/247804.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "",
+      "extras": {
+        "_internal_document_id": 247804,
+        "_version_id": 12
+      }
+    },
+    {
+      "note": "Sen Floor Amend 2 AM 39 0569",
+      "links": [
+        {
+          "url": "http://www.legis.ga.gov/Legislation/20252026/249028.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "",
+      "extras": {
+        "_internal_document_id": 249028,
+        "_version_id": 10
+      }
+    },
+    {
+      "note": "Sen Floor Amend 1 AM 39 0550",
+      "links": [
+        {
+          "url": "http://www.legis.ga.gov/Legislation/20252026/248798.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "",
+      "extras": {
+        "_internal_document_id": 248798,
+        "_version_id": 8
+      }
+    },
+    {
+      "note": "SCSFA to HB 979",
+      "links": [
+        {
+          "url": "http://www.legis.ga.gov/Legislation/20252026/247098.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "",
+      "extras": {
+        "_internal_document_id": 247098,
+        "_version_id": 6
+      }
+    },
+    {
+      "note": "Sen Floor Amend 2",
+      "links": [
+        {
+          "url": "http://www.legis.ga.gov/Legislation/20252026/247084.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "",
+      "extras": {
+        "_internal_document_id": 247084,
+        "_version_id": 5
+      }
+    },
+    {
+      "note": "Sen Floor Amend 1 AM 39 0520",
+      "links": [
+        {
+          "url": "http://www.legis.ga.gov/Legislation/20252026/247074.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "",
+      "extras": {
+        "_internal_document_id": 247074,
+        "_version_id": 4
+      }
+    },
+    {
+      "note": "LC 48 1653/a",
+      "links": [
+        {
+          "url": "http://www.legis.ga.gov/Legislation/20252026/239906.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "",
+      "extras": {
+        "_internal_document_id": 239906,
+        "_version_id": 2
+      }
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "note": "api"
+    },
+    {
+      "url": "http://webservices.legis.ga.gov/GGAServices/Legislation/Service.svc?wsdl",
+      "note": "api"
+    },
+    {
+      "url": "https://www.legis.ga.gov/legislation/72239",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "guid": 72239
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ga/government",
+    "name": "Georgia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ga"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-05T17:17:22Z"
+  }
+}

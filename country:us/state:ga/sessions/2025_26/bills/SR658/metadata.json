@@ -1,0 +1,144 @@
+{
+  "legislative_session": "2025_26",
+  "identifier": "SR 658",
+  "title": "Kennesaw State University Owls Football Team; congratulate",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "resolution"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A RESOLUTION congratulating and commending the Kennesaw State University Owls football team for winning the 2025 Conference USA Championship; and for other purposes."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ga-2025_26-sr658"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Senate Hopper",
+      "date": "2026-01-29",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:23Z"
+      }
+    },
+    {
+      "description": "Senate Read and Adopted",
+      "date": "2026-02-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:23Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Kay Kirkpatrick",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Kay Kirkpatrick\"}",
+      "organization_id": null
+    },
+    {
+      "name": "John Albers",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"John Albers\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Ed Setzler",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Ed Setzler\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Donzella James",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Donzella James\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Michael 'Doc' Rhett",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Michael 'Doc' Rhett\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jaha Howard",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jaha Howard\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Read and adopted LC 129 0821",
+      "links": [
+        {
+          "url": "http://www.legis.ga.gov/Legislation/20252026/240857.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "",
+      "extras": {
+        "_internal_document_id": 240857,
+        "_version_id": 3
+      }
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "note": "api"
+    },
+    {
+      "url": "http://webservices.legis.ga.gov/GGAServices/Legislation/Service.svc?wsdl",
+      "note": "api"
+    },
+    {
+      "url": "https://www.legis.ga.gov/legislation/72604",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "guid": 72604
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ga/government",
+    "name": "Georgia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ga"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-05T17:17:23Z"
+  }
+}

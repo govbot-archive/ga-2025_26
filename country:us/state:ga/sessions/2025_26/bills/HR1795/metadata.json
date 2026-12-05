@@ -1,0 +1,151 @@
+{
+  "legislative_session": "2025_26",
+  "identifier": "HR 1795",
+  "title": "Local school systems; adopt policies that encourage student civic and political participation; urge",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "resolution"
+  ],
+  "subject": [
+    "EDUCATION",
+    "LOCAL GOVERNMENT"
+  ],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A RESOLUTION urging local school systems to adopt policies that encourage student civic and political participation; and for other purposes."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ga-2025_26-hr1795"
+    }
+  ],
+  "actions": [
+    {
+      "description": "House Hopper",
+      "date": "2026-03-19",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:23Z"
+      }
+    },
+    {
+      "description": "House First Readers",
+      "date": "2026-03-20",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:23Z"
+      }
+    },
+    {
+      "description": "House Second Readers",
+      "date": "2026-03-23",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:23Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Bryce Berry",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Bryce Berry\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Omari Crawford",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Omari Crawford\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Stacey Evans",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Stacey Evans\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Anne Allen Westbrook",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Anne Allen Westbrook\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Akbar Ali",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Akbar Ali\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "LC 64 0107/a",
+      "links": [
+        {
+          "url": "http://www.legis.ga.gov/Legislation/20252026/246655.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "",
+      "extras": {
+        "_internal_document_id": 246655,
+        "_version_id": 2
+      }
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "note": "api"
+    },
+    {
+      "url": "http://webservices.legis.ga.gov/GGAServices/Legislation/Service.svc?wsdl",
+      "note": "api"
+    },
+    {
+      "url": "https://www.legis.ga.gov/legislation/74274",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "guid": 74274
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ga/government",
+    "name": "Georgia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ga"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-05T17:17:23Z"
+  }
+}

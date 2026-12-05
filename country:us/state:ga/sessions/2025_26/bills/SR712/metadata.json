@@ -1,0 +1,224 @@
+{
+  "legislative_session": "2025_26",
+  "identifier": "SR 712",
+  "title": "Consulate-General of Japan in Atlanta; recognize",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "resolution"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A RESOLUTION recognizing the 52nd anniversary of the Consulate-General of Japan in Atlanta; and for other purposes."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ga-2025_26-sr712"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Senate Hopper",
+      "date": "2026-02-05",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "Senate Read and Adopted",
+      "date": "2026-02-06",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Frank Ginn",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Frank Ginn\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Sally Harrell",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Sally Harrell\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jason Anavitarte",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jason Anavitarte\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Kay Kirkpatrick",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Kay Kirkpatrick\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Drew Echols",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Drew Echols\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Tonya Anderson",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Tonya Anderson\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Blake Tillery",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Blake Tillery\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Greg Dolezal",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Greg Dolezal\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Steve Gooch",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Steve Gooch\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Larry Walker, III",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Larry Walker, III\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Elena Parent",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Elena Parent\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Nan Orrock",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Nan Orrock\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Gail Davenport",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Gail Davenport\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jaha Howard",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jaha Howard\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Matt Brass",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Matt Brass\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Kenya Wicks",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Kenya Wicks\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Read and adopted LC 129 0947",
+      "links": [
+        {
+          "url": "http://www.legis.ga.gov/Legislation/20252026/241651.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "",
+      "extras": {
+        "_internal_document_id": 241651,
+        "_version_id": 3
+      }
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "note": "api"
+    },
+    {
+      "url": "http://webservices.legis.ga.gov/GGAServices/Legislation/Service.svc?wsdl",
+      "note": "api"
+    },
+    {
+      "url": "https://www.legis.ga.gov/legislation/72896",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "guid": 72896
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ga/government",
+    "name": "Georgia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ga"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-05T17:17:21Z"
+  }
+}

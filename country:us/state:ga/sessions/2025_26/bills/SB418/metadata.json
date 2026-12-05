@@ -1,0 +1,374 @@
+{
+  "legislative_session": "2025_26",
+  "identifier": "SB 418",
+  "title": "Torts; cause of action against the knowing and unauthorized use of an individual's photograph or image together with representations of nudity or sexually explicit conduct; provide",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "TORTS"
+  ],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL to be entitled an Act to amend Chapter 1 of Title 51 of the Official Code of Georgia Annotated, relating to general provisions regarding torts, so as to provide a cause of action against the knowing and unauthorized use of an individual's photograph or image together with representations of nudity or sexually explicit conduct; to provide for stays of such causes of action; to provide for definitions; to provide for related matters; to repeal conflicting laws; and for other purposes."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ga-2025_26-sb418"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Senate Hopper",
+      "date": "2026-01-21",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:20Z"
+      }
+    },
+    {
+      "description": "Senate Read and Referred",
+      "date": "2026-01-27",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Judiciary",
+          "entity_type": "organization",
+          "organization_id": null
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:20Z"
+      }
+    },
+    {
+      "description": "Senate Committee Favorably Reported  By Substitute",
+      "date": "2026-03-03",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage-favorable"
+      ],
+      "related_entities": [
+        {
+          "name": "Judiciary",
+          "entity_type": "organization",
+          "organization_id": null
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:20Z"
+      }
+    },
+    {
+      "description": "Senate Read Second Time",
+      "date": "2026-03-04",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:20Z"
+      }
+    },
+    {
+      "description": "Senate Tabled",
+      "date": "2026-03-06",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:20Z"
+      }
+    },
+    {
+      "description": "Senate Taken from Table",
+      "date": "2026-03-06",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:20Z"
+      }
+    },
+    {
+      "description": "Senate Third Read",
+      "date": "2026-03-06",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:20Z"
+      }
+    },
+    {
+      "description": "Senate Passed/Adopted By Substitute",
+      "date": "2026-03-06",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:20Z"
+      }
+    },
+    {
+      "description": "House First Readers",
+      "date": "2026-03-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:20Z"
+      }
+    },
+    {
+      "description": "House Second Readers",
+      "date": "2026-03-10",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:20Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Max Burns",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Max Burns\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Elena Parent",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Elena Parent\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jason Anavitarte",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jason Anavitarte\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Shawn Still",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Shawn Still\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Bo Hatchett",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Bo Hatchett\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Brian Strickland",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Brian Strickland\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Nan Orrock",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Nan Orrock\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Randy Robertson",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Randy Robertson\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jason T. Dickerson",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jason T. Dickerson\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Harold Jones II",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Harold Jones II\"}",
+      "organization_id": null
+    },
+    {
+      "name": "RaShaun Kemp",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"RaShaun Kemp\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jaha Howard",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jaha Howard\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Kenya Wicks",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Kenya Wicks\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Blake Tillery",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Blake Tillery\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "As Passed Senate",
+      "links": [
+        {
+          "url": "http://www.legis.ga.gov/Legislation/20252026/245438.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "",
+      "extras": {
+        "_internal_document_id": 245438,
+        "_version_id": 8
+      }
+    },
+    {
+      "note": "Committee Sub LC 49 2762S",
+      "links": [
+        {
+          "url": "http://www.legis.ga.gov/Legislation/20252026/244486.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "",
+      "extras": {
+        "_internal_document_id": 244486,
+        "_version_id": 7
+      }
+    },
+    {
+      "note": "Floor Amend 2",
+      "links": [
+        {
+          "url": "http://www.legis.ga.gov/Legislation/20252026/245360.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "",
+      "extras": {
+        "_internal_document_id": 245360,
+        "_version_id": 5
+      }
+    },
+    {
+      "note": "Floor Amend 1 AM 49 0299",
+      "links": [
+        {
+          "url": "http://www.legis.ga.gov/Legislation/20252026/245322.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "",
+      "extras": {
+        "_internal_document_id": 245322,
+        "_version_id": 4
+      }
+    },
+    {
+      "note": "As introduced LC 49 2512",
+      "links": [
+        {
+          "url": "http://www.legis.ga.gov/Legislation/20252026/240094.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "",
+      "extras": {
+        "_internal_document_id": 240094,
+        "_version_id": 2
+      }
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "note": "api"
+    },
+    {
+      "url": "http://webservices.legis.ga.gov/GGAServices/Legislation/Service.svc?wsdl",
+      "note": "api"
+    },
+    {
+      "url": "https://www.legis.ga.gov/legislation/72324",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "guid": 72324
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ga/government",
+    "name": "Georgia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ga"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-05T17:17:20Z"
+  }
+}

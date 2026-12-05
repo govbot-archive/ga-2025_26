@@ -1,0 +1,217 @@
+{
+  "legislative_session": "2025_26",
+  "identifier": "SB 531",
+  "title": "Electors; convictions for offenses involving the purchase, possession, or control of certain controlled substances shall not prevent persons from registering, remaining registered, or voting; provide",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "CRIMES AND OFFENSES (CRIMINAL CODE)",
+    "ELECTIONS"
+  ],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL to be entitled an Act to amend Code Section 21-2-216 of the Official Code of Georgia Annotated, relating to qualifications of electors generally, reregistration of electors purged from list, eligibility of nonresidents who vote in presidential elections, retention of qualification for standing as elector, evidence of citizenship, and check of convicted felons and deceased persons databases, so as to provide that convictions for offenses involving the purchase, possession, or control of certain controlled substances shall not prevent persons from registering, remaining registered, or voting; to provide for a definition; to provide for related matters; to provide an effective date; to repeal conflicting laws; and for other purposes."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ga-2025_26-sb531"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Senate Hopper",
+      "date": "2026-02-18",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "Senate Read and Referred",
+      "date": "2026-02-19",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Ethics",
+          "entity_type": "organization",
+          "organization_id": null
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Harold Jones II",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Harold Jones II\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Elena Parent",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Elena Parent\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Sonya Halpern",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Sonya Halpern\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Tonya Anderson",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Tonya Anderson\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Gail Davenport",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Gail Davenport\"}",
+      "organization_id": null
+    },
+    {
+      "name": "RaShaun Kemp",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"RaShaun Kemp\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Kenya Wicks",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Kenya Wicks\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jaha Howard",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jaha Howard\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Nan Orrock",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Nan Orrock\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Josh McLaurin",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Josh McLaurin\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Kim Jackson",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Kim Jackson\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Nabilah Parkes",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Nabilah Parkes\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Sheikh Rahman",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Sheikh Rahman\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Nikki Merritt",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Nikki Merritt\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "As Introduced LC 49 2688",
+      "links": [
+        {
+          "url": "http://www.legis.ga.gov/Legislation/20252026/243106.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "",
+      "extras": {
+        "_internal_document_id": 243106,
+        "_version_id": 2
+      }
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "note": "api"
+    },
+    {
+      "url": "http://webservices.legis.ga.gov/GGAServices/Legislation/Service.svc?wsdl",
+      "note": "api"
+    },
+    {
+      "url": "https://www.legis.ga.gov/legislation/73381",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "guid": 73381
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ga/government",
+    "name": "Georgia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ga"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-05T17:17:21Z"
+  }
+}

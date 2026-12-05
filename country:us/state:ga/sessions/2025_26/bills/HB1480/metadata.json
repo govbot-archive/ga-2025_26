@@ -1,0 +1,169 @@
+{
+  "legislative_session": "2025_26",
+  "identifier": "HB 1480",
+  "title": "Georgia Medicare for All Act; enact",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "COURTS",
+    "CRIMES AND OFFENSES (CRIMINAL CODE)",
+    "DOMESTIC RELATIONS",
+    "EDUCATION",
+    "GENERAL PROVISIONS, OCGA",
+    "HEALTH",
+    "INSURANCE",
+    "PENAL INSTITUTIONS",
+    "PROFESSIONS AND BUSINESSES",
+    "PUBLIC OFFICERS AND EMPLOYEES",
+    "REVENUE AND TAXATION",
+    "SOCIAL SERVICES"
+  ],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL to be entitled an Act to amend Chapter 4 of Title 49 of the O.C.G.A., relating to public assistance; to amend Title 49 of the O.C.G.A., relating to social services, and an Act amending said title, approved April 15, 2014 (Ga. L. 2014, p. 293), so as to repeal provisions regarding prohibition of Medicaid expansion; to amend Titles 31, 42, and 43, relating to health, penal institutions, and professions and businesses, respectively, and an Act amending Titles 31 and 43, approved March 23, 2023 (Ga. L. 2023, p. 6), so as to repeal provisions relating to treatment of gender dysphoria; to amend Titles 1, 15, 16, 19, 20, 31, 33, 43, 45, 48, 49, and an Act amending said titles, approved May 7, 2019 (Ga. L. 2019, p. 711), so as to repeal and revise provisions relating to abortion; to provide for related matters; to provide for contingent effectiveness; to repeal conflicting laws; and for other purposes."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ga-2025_26-hb1480"
+    }
+  ],
+  "actions": [
+    {
+      "description": "House Hopper",
+      "date": "2026-02-26",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "House First Readers",
+      "date": "2026-03-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    },
+    {
+      "description": "House Second Readers",
+      "date": "2026-03-04",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:21Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Gabriel Sanchez",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Gabriel Sanchez\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Ruwa Romman",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Ruwa Romman\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Park Cannon",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Park Cannon\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Angela Moore",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Angela Moore\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Sam Park",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Sam Park\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Sandra Scott",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Sandra Scott\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "LC 65 0019/a",
+      "links": [
+        {
+          "url": "http://www.legis.ga.gov/Legislation/20252026/244450.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "",
+      "extras": {
+        "_internal_document_id": 244450,
+        "_version_id": 2
+      }
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "note": "api"
+    },
+    {
+      "url": "http://webservices.legis.ga.gov/GGAServices/Legislation/Service.svc?wsdl",
+      "note": "api"
+    },
+    {
+      "url": "https://www.legis.ga.gov/legislation/73762",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "guid": 73762
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ga/government",
+    "name": "Georgia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ga"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-05T17:17:21Z"
+  }
+}

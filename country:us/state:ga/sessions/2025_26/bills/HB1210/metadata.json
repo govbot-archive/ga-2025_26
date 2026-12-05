@@ -1,0 +1,153 @@
+{
+  "legislative_session": "2025_26",
+  "identifier": "HB 1210",
+  "title": "Courts; protections for children who adopt an identity that differs from their sex; provide",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "COURTS",
+    "DOMESTIC RELATIONS",
+    "SOCIAL SERVICES",
+    "STATE GOVERNMENT"
+  ],
+  "abstracts": [
+    {
+      "note": "description",
+      "abstract": "A BILL to be entitled an Act to amend Part 1 of Article 3 of Chapter 11 of Title 15 of the O.C.G.A., relating to general provisions relative to dependency proceedings, so as to provide for protections for children who adopt an identity that differs from their sex; to provide for definitions; to amend Chapter 15 of Title 19 of the O.C.G.A., relating to child abuse, so as to provide for protections for children who adopt an identity that differs from their sex; to provide for definitions; to amend Title 49 of the O.C.G.A., relating to social services, so as to provide for the right to exercise religious beliefs or other strongly held beliefs of certain caregivers; to provide for certification; to amend Chapter 1 of Title 50 of the O.C.G.A., relating to general provisions relative to state government, so as to provide limitations for state employees and contractors regarding a parent-child relationship; to provide for related matters; to provide for severability; to repeal conflicting laws; and for other purposes."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ga-2025_26-hb1210"
+    }
+  ],
+  "actions": [
+    {
+      "description": "House Hopper",
+      "date": "2026-02-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:22Z"
+      }
+    },
+    {
+      "description": "House First Readers",
+      "date": "2026-02-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-1"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:22Z"
+      }
+    },
+    {
+      "description": "House Second Readers",
+      "date": "2026-02-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-05T17:17:22Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Noelle Kahaian",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Noelle Kahaian\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Charlice Byrd",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Charlice Byrd\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Emory Dunahoo",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Emory Dunahoo\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Dale Washburn",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Dale Washburn\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Josh Bonner",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Josh Bonner\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "LC 48 1699/a",
+      "links": [
+        {
+          "url": "http://www.legis.ga.gov/Legislation/20252026/241647.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "",
+      "extras": {
+        "_internal_document_id": 241647,
+        "_version_id": 2
+      }
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "http://webservices.legis.ga.gov/GGAServices/Members/Service.svc?wsdl",
+      "note": "api"
+    },
+    {
+      "url": "http://webservices.legis.ga.gov/GGAServices/Legislation/Service.svc?wsdl",
+      "note": "api"
+    },
+    {
+      "url": "https://www.legis.ga.gov/legislation/72886",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "guid": 72886
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ga/government",
+    "name": "Georgia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ga"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-05T17:17:22Z"
+  }
+}
